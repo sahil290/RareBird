@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "RareBird",
+    "slug": "RareBird",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/rarebird.svg",
+    "scheme": "rarebird",
+    "userInterfaceStyle": "dark",
+    "updates": {
+      "enabled": false
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0c0c0c",
+        "foregroundImage": "./assets/images/rarebird.svg"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/rarebird.svg"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/rarebird.svg",
+          "imageWidth": 300,
+          "resizeMode": "contain",
+          "backgroundColor": "#0c0c0c",
+          "dark": {
+            "backgroundColor": "#0c0c0c"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
